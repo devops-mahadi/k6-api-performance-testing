@@ -1,0 +1,10 @@
+{
+  "baseUrl": "http://localhost:5000",
+  "vus": 10,
+  "duration": "1m",
+  "getProbability": 0.4,
+  "endpoints": ["/api/health", "/api/status"],
+  "postEndpoints": ["/api/data", "/api/upload"],
+  "minSleep": 1,
+  "maxSleep": 5
+}
